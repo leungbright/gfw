@@ -33,3 +33,7 @@
 .cloudaccess.icu
 .ins66.com
 .vercel.app
+#letsencrypt acme
+.acme-v02.api.letsencrypt.org
+#himalaya
+.himalaya.com
