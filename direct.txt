@@ -147,3 +147,5 @@
 .hddj8888.com
 #alidns doh/doq direct
 .alidns.com
+#quad9 doq direct
+.quad9.net
