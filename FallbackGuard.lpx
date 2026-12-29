@@ -1,0 +1,7 @@
+#!name=兜底守卫
+#!desc=每5分钟单点探活兜底切换当前路径，连续失败2次后逐个单点探活候选子组并自动切换，不做批量测速（适合CF节点）。前提：兜底切换为select组。
+#!author=Muse
+#!category=定时任务
+
+[Script]
+cron "*/5 * * * *" script-path=https://cdn.jsdelivr.net/gh/leungbright/gfw@main/fallback-guard.js, timeout=120, tag=兜底守卫
